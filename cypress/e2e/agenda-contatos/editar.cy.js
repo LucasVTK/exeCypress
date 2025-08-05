@@ -12,7 +12,7 @@ describe('Deve editar um contato já existente', () => {
         cy.get('input[type="email"]').clear()
         cy.get('input[type="email"]').type('exemplo@edit.com')
         cy.get('input[type="tel"]').clear()
-        cy.get('input[type="tel"]').type('987654321')
+        cy.get('input[type="tel"]').type('65438392')
         cy.get('button[type="submit"]').click()
         cy.screenshot('editar-contato')
     })
